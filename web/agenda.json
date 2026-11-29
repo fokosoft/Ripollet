@@ -2,38 +2,6 @@
 "fuente": "Agenda de ripollet.cat",
 "actos": [
 {
-"titulo": "Encesa de l’enllumenat de Nadal i inauguració del Bosc Màgic",
-"inicio": "2026-11-27T17:00:00+01:00",
-"fin": "2026-11-27T23:59:59+01:00",
-"lugar": "Plaça de Joan Abad",
-"descripcion": "A partir de les 17 h, a la pl. Joan Abad",
-"url": "https://www.ripollet.cat/actualitat/agenda/encesa-de-l2019enllumenat-de-nadal-i-inauguracio-del-bosc-magic"
-},
-{
-"titulo": "Manual per sobreviure al patriarcat",
-"inicio": "2026-11-27T18:00:00+01:00",
-"fin": "2026-11-27T23:59:59+01:00",
-"lugar": "Casal de Joves de Ripollet",
-"descripcion": "A les 18 h, al Casal de Joves",
-"url": "https://www.ripollet.cat/actualitat/agenda/manual-per-sobreviure-al-patriarcat"
-},
-{
-"titulo": "Club Cinema i Literatura: Matar un ruiseñor",
-"inicio": "2026-11-27T19:30:00+01:00",
-"fin": "2026-11-27T20:30:00+01:00",
-"lugar": "La Libre, Ripollet",
-"descripcion": "A les 19.30 h, a Lalibre",
-"url": "https://www.ripollet.cat/actualitat/agenda/club-cinema-i-literatura-matar-un-ruisenor"
-},
-{
-"titulo": "Teatre: Dinamarca",
-"inicio": "2026-11-27T20:30:00+01:00",
-"fin": "2026-11-27T23:59:59+01:00",
-"lugar": "Teatre Auditori del Mercat Vell",
-"descripcion": "A les 20.30 h, al Teatre Auditori",
-"url": "https://www.ripollet.cat/actualitat/agenda/teatre-dinamarca"
-},
-{
 "titulo": "Fira de Santa Llúcia",
 "inicio": "2026-11-28T10:00:00+01:00",
 "fin": "2026-11-28T21:00:00+01:00",
@@ -42,36 +10,12 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/fira-de-santa-llucia-3"
 },
 {
-"titulo": "Trobada Tribu Mamicria especial 25N",
-"inicio": "2026-11-28T10:00:00+01:00",
-"fin": "2026-11-28T11:00:00+01:00",
-"lugar": "Centre Cultural",
-"descripcion": "De 10 a 11 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/trobada-tribu-mamicria-especial-25n-1"
-},
-{
 "titulo": "Matinal de tions i música en família",
 "inicio": "2026-11-28T10:30:00+01:00",
 "fin": "2026-11-28T23:59:59+01:00",
 "lugar": "Parc Gassó Vargas",
 "descripcion": "A les 10.30 h, al parc de Gassó Vargas",
 "url": "https://www.ripollet.cat/actualitat/agenda/matinal-de-tions-i-musica-en-familia"
-},
-{
-"titulo": "Taller d’ioga per a embarassades i postpart amb nadons",
-"inicio": "2026-11-28T11:00:00+01:00",
-"fin": "2026-11-28T12:00:00+01:00",
-"lugar": "Centre Cultural de Ripollet",
-"descripcion": "D’11 a 12 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-d2019ioga-per-a-embarassades-i-postpart-amb-nadons"
-},
-{
-"titulo": "Presentació de l’exposició fotogràfica Pensant en Walter Reuter, de Núria Saura-Freixes.",
-"inicio": "2026-11-28T12:00:00+01:00",
-"fin": "2026-11-28T15:00:00+01:00",
-"lugar": "El Local, carrer de Monturiol",
-"descripcion": "De 12–15 h, a el Local",
-"url": "https://www.ripollet.cat/actualitat/agenda/presentacio-de-l2019exposicio-fotografica-pensant-en-walter-reuter-de-nuria-saura-freixes"
 },
 {
 "titulo": "Performance de dansa: “Un crit en moviment”",
