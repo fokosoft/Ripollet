@@ -2,6 +2,86 @@
 "fuente": "Agenda de ripollet.cat",
 "actos": [
 {
+"titulo": "Club Lectura Fàcil: Carta d’una desconeguda, de Stefan Zweig",
+"inicio": "2026-12-02T00:00:00+01:00",
+"fin": "2026-12-02T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/club-lectura-facil-carta-d2019una-desconeguda-de-stefan-zweig"
+},
+{
+"titulo": "Nits de Música amb el Patge Monnar",
+"inicio": "2026-12-02T18:00:00+01:00",
+"fin": "2026-12-02T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 19 h, a la seu de l’Agrupació Pessebristes de Ripollet",
+"url": "https://www.ripollet.cat/actualitat/agenda/nits-de-musica-amb-el-patge-monnar"
+},
+{
+"titulo": "Hissada de la bandera i lectura del Manifest del Dia Internacional de les Persones amb Discapacitat",
+"inicio": "2026-12-03T00:00:00+01:00",
+"fin": "2026-12-03T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 12 h, a l’Ajuntament",
+"url": "https://www.ripollet.cat/actualitat/agenda/hissada-de-la-bandera-i-lectura-del-manifest-del-dia-internacional-de-les-persones-amb-discapacitat"
+},
+{
+"titulo": "Fem tribu a Can Mas",
+"inicio": "2026-12-03T00:00:00+01:00",
+"fin": "2026-12-03T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 17 h, al Centre Cívic de Can Mas",
+"url": "https://www.ripollet.cat/actualitat/agenda/fem-tribu-a-can-mas"
+},
+{
+"titulo": "Club Còmic Infantil: La pequeña forastera: Siúil, a Rún, de Nagabe",
+"inicio": "2026-12-03T17:30:00+01:00",
+"fin": "2026-12-03T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 17.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/club-comic-infantil-la-pequena-forastera-siuil-a-run-de-nagabe"
+},
+{
+"titulo": "Per Nadal, diversió... a sac!",
+"inicio": "2026-12-03T18:00:00+01:00",
+"fin": "2026-12-03T19:00:00+01:00",
+"lugar": "",
+"descripcion": "De 18 a 19 h, al pati del Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac"
+},
+{
+"titulo": "Concert: Ster Wax + Manu Cano",
+"inicio": "2026-12-03T20:00:00+01:00",
+"fin": "2026-12-03T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 20 h, a El Local",
+"url": "https://www.ripollet.cat/actualitat/agenda/concert-ster-wax-manu-cano"
+},
+{
+"titulo": "Taller de manualitats",
+"inicio": "2026-12-04T17:30:00+01:00",
+"fin": "2026-12-04T19:30:00+01:00",
+"lugar": "",
+"descripcion": "De 17.30 a 19.30 h, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-manualitats"
+},
+{
+"titulo": "Taller de polseres infantil i pinta-cares",
+"inicio": "2026-12-05T11:00:00+01:00",
+"fin": "2026-12-05T13:00:00+01:00",
+"lugar": "",
+"descripcion": "D’11 a 13 h, al Mercat  Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-polseres-infantil-i-pinta-cares"
+},
+{
+"titulo": "Montserrat: “Visites inesperades”, Museu i Escolania",
+"inicio": "2026-12-08T09:00:00+01:00",
+"fin": "2026-12-08T23:59:59+01:00",
+"lugar": "",
+"descripcion": "Sortida a les 9 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/montserrat-201cvisites-inesperades201d-museu-i-escolania-1"
+},
+{
 "titulo": "Comprar a Ripollet aquest Nadal pot tenir premi: un viatge a Disneyland París.",
 "inicio": "2026-12-09T00:00:00+01:00",
 "fin": "2027-01-05T23:59:59+01:00",
@@ -10,12 +90,76 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
+"titulo": "Club ChickLit: Els ponts de Madison County, de Robert James Waller",
+"inicio": "2026-12-09T18:30:00+01:00",
+"fin": "2026-12-09T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/club-chicklit-els-ponts-de-madison-county-de-robert-james-waller"
+},
+{
+"titulo": "El Museu endolceix les festes: “Mantecaos i polvorons, un clàssic que no passa de moda”",
+"inicio": "2026-12-10T18:00:00+01:00",
+"fin": "2026-12-10T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 18 h, al CIP Molí d’en Rata",
+"url": "https://www.ripollet.cat/actualitat/agenda/el-museu-endolceix-les-festes-201cmantecaos-i-polvorons-un-classic-que-no-passa-de-moda201d"
+},
+{
+"titulo": "Per Nadal, diversió... a sac!",
+"inicio": "2026-12-10T18:00:00+01:00",
+"fin": "2026-12-10T19:00:00+01:00",
+"lugar": "",
+"descripcion": "De 18 a 19 h, a l’Espai Maria Aurèlia Capmany",
+"url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac-1"
+},
+{
+"titulo": "Nits de música: Centenari de Jerry Lewis (3a part)",
+"inicio": "2026-12-10T19:00:00+01:00",
+"fin": "2026-12-10T20:00:00+01:00",
+"lugar": "",
+"descripcion": "A les 19 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/nits-de-musica-centenari-de-jerry-lewis-3a-part"
+},
+{
+"titulo": "Cursa solidària “Units per la vida, units pel Clavé”",
+"inicio": "2026-12-11T09:30:00+01:00",
+"fin": "2026-12-11T10:30:00+01:00",
+"lugar": "",
+"descripcion": "A les 9.30 h, als carrers del poble",
+"url": "https://www.ripollet.cat/actualitat/agenda/cursa-solidaria-201cunits-per-la-vida-units-pel-clave201d"
+},
+{
+"titulo": "Taller de gegants i venda de calendaris",
+"inicio": "2026-12-11T11:00:00+01:00",
+"fin": "2026-12-11T23:59:59+01:00",
+"lugar": "",
+"descripcion": "A les 11 h, davant el Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-gegants-i-venda-de-calendaris"
+},
+{
+"titulo": "Taller de manualitats",
+"inicio": "2026-12-11T17:30:00+01:00",
+"fin": "2026-12-11T19:30:00+01:00",
+"lugar": "",
+"descripcion": "De 17.30 a 19.30 h, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-manualitats-1"
+},
+{
 "titulo": "Els Pastorets de Ripollet, de Folch i Torres",
 "inicio": "2026-12-12T00:00:00+01:00",
 "fin": "2026-12-12T23:59:59+01:00",
 "lugar": "Centre Parroquial de Ripollet",
 "descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
+},
+{
+"titulo": "Posa’t les banyes amb la Marató",
+"inicio": "2026-12-12T11:00:00+01:00",
+"fin": "2026-12-12T12:00:00+01:00",
+"lugar": "",
+"descripcion": "A les 11 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/posa2019t-les-banyes-amb-la-marato-1"
 },
 {
 "titulo": "Nova edició de la Binga Musical Nadalenca de Dones per Can Mas",
