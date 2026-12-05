@@ -2,70 +2,6 @@
 "fuente": "Agenda de ripollet.cat",
 "actos": [
 {
-"titulo": "Hissada de la bandera i lectura del Manifest del Dia Internacional de les Persones amb Discapacitat",
-"inicio": "2026-12-03T00:00:00+01:00",
-"fin": "2026-12-03T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 12 h, a l’Ajuntament",
-"url": "https://www.ripollet.cat/actualitat/agenda/hissada-de-la-bandera-i-lectura-del-manifest-del-dia-internacional-de-les-persones-amb-discapacitat"
-},
-{
-"titulo": "Fem tribu a Can Mas",
-"inicio": "2026-12-03T00:00:00+01:00",
-"fin": "2026-12-03T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 17 h, al Centre Cívic de Can Mas",
-"url": "https://www.ripollet.cat/actualitat/agenda/fem-tribu-a-can-mas"
-},
-{
-"titulo": "Club Còmic Infantil: La pequeña forastera: Siúil, a Rún, de Nagabe",
-"inicio": "2026-12-03T17:30:00+01:00",
-"fin": "2026-12-03T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 17.30 h, a la Biblioteca Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/club-comic-infantil-la-pequena-forastera-siuil-a-run-de-nagabe"
-},
-{
-"titulo": "Per Nadal, diversió... a sac!",
-"inicio": "2026-12-03T18:00:00+01:00",
-"fin": "2026-12-03T19:00:00+01:00",
-"lugar": "",
-"descripcion": "De 18 a 19 h, al pati del Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac"
-},
-{
-"titulo": "Concert: Ster Wax + Manu Cano",
-"inicio": "2026-12-03T20:00:00+01:00",
-"fin": "2026-12-03T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 20 h, a El Local",
-"url": "https://www.ripollet.cat/actualitat/agenda/concert-ster-wax-manu-cano"
-},
-{
-"titulo": "Taller de manualitats",
-"inicio": "2026-12-04T17:30:00+01:00",
-"fin": "2026-12-04T19:30:00+01:00",
-"lugar": "",
-"descripcion": "De 17.30 a 19.30 h, al Mercat Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-manualitats"
-},
-{
-"titulo": "Taller de polseres infantil i pinta-cares",
-"inicio": "2026-12-05T11:00:00+01:00",
-"fin": "2026-12-05T13:00:00+01:00",
-"lugar": "",
-"descripcion": "D’11 a 13 h, al Mercat  Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-polseres-infantil-i-pinta-cares"
-},
-{
-"titulo": "Montserrat: “Visites inesperades”, Museu i Escolania",
-"inicio": "2026-12-08T09:00:00+01:00",
-"fin": "2026-12-08T23:59:59+01:00",
-"lugar": "",
-"descripcion": "Sortida a les 9 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/montserrat-201cvisites-inesperades201d-museu-i-escolania-1"
-},
-{
 "titulo": "Comprar a Ripollet aquest Nadal pot tenir premi: un viatge a Disneyland París.",
 "inicio": "2026-12-09T00:00:00+01:00",
 "fin": "2027-01-05T23:59:59+01:00",
@@ -74,52 +10,12 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Club ChickLit: Els ponts de Madison County, de Robert James Waller",
-"inicio": "2026-12-09T18:30:00+01:00",
-"fin": "2026-12-09T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/club-chicklit-els-ponts-de-madison-county-de-robert-james-waller"
-},
-{
-"titulo": "El Museu endolceix les festes: “Mantecaos i polvorons, un clàssic que no passa de moda”",
-"inicio": "2026-12-10T18:00:00+01:00",
-"fin": "2026-12-10T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 18 h, al CIP Molí d’en Rata",
-"url": "https://www.ripollet.cat/actualitat/agenda/el-museu-endolceix-les-festes-201cmantecaos-i-polvorons-un-classic-que-no-passa-de-moda201d"
-},
-{
-"titulo": "Per Nadal, diversió... a sac!",
-"inicio": "2026-12-10T18:00:00+01:00",
-"fin": "2026-12-10T19:00:00+01:00",
-"lugar": "",
-"descripcion": "De 18 a 19 h, a l’Espai Maria Aurèlia Capmany",
-"url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac-1"
-},
-{
 "titulo": "Nits de música: Centenari de Jerry Lewis (3a part)",
 "inicio": "2026-12-10T19:00:00+01:00",
 "fin": "2026-12-10T20:00:00+01:00",
 "lugar": "",
 "descripcion": "A les 19 h, al Centre Cultural",
 "url": "https://www.ripollet.cat/actualitat/agenda/nits-de-musica-centenari-de-jerry-lewis-3a-part"
-},
-{
-"titulo": "Cursa solidària “Units per la vida, units pel Clavé”",
-"inicio": "2026-12-11T09:30:00+01:00",
-"fin": "2026-12-11T10:30:00+01:00",
-"lugar": "",
-"descripcion": "A les 9.30 h, als carrers del poble",
-"url": "https://www.ripollet.cat/actualitat/agenda/cursa-solidaria-201cunits-per-la-vida-units-pel-clave201d"
-},
-{
-"titulo": "Taller de gegants i venda de calendaris",
-"inicio": "2026-12-11T11:00:00+01:00",
-"fin": "2026-12-11T23:59:59+01:00",
-"lugar": "",
-"descripcion": "A les 11 h, davant el Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-gegants-i-venda-de-calendaris"
 },
 {
 "titulo": "Taller de manualitats",
@@ -138,12 +34,76 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
 },
 {
+"titulo": "Taller de polseres infantil i pinta-cares",
+"inicio": "2026-12-12T11:00:00+01:00",
+"fin": "2026-12-12T13:00:00+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "D’11 a 13 h, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-polseres-infantil-i-pinta-cares-1"
+},
+{
 "titulo": "Posa’t les banyes amb la Marató",
 "inicio": "2026-12-12T11:00:00+01:00",
 "fin": "2026-12-12T12:00:00+01:00",
 "lugar": "",
 "descripcion": "A les 11 h, al Centre Cultural",
 "url": "https://www.ripollet.cat/actualitat/agenda/posa2019t-les-banyes-amb-la-marato-1"
+},
+{
+"titulo": "Taller de centres de taula de Nadal",
+"inicio": "2026-12-12T11:00:00+01:00",
+"fin": "2026-12-12T13:00:00+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "D’11 a 13 h, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-centres-de-taula-de-nadal"
+},
+{
+"titulo": "Inauguració de la 47a Exposició de Pessebre",
+"inicio": "2026-12-12T17:30:00+01:00",
+"fin": "2026-12-12T18:30:00+01:00",
+"lugar": "Seu de l'Agrupació Pessebristes de Ripollet",
+"descripcion": "A les 17.30 h, a la seu de l’Agrupació Pessebristes de Ripollet",
+"url": "https://www.ripollet.cat/actualitat/agenda/inauguracio-de-la-47a-exposicio-de-pessebre"
+},
+{
+"titulo": "Mostra d’Art Inclusiu",
+"inicio": "2026-12-12T18:00:00+01:00",
+"fin": "2026-12-12T23:59:59+01:00",
+"lugar": "Escola Pinetons",
+"descripcion": "A les 18 h, a l’Escola Pinetons",
+"url": "https://www.ripollet.cat/actualitat/agenda/mostra-d2019art-inclusiu"
+},
+{
+"titulo": "El Museu dona joc: “Joc de rol”",
+"inicio": "2026-12-12T18:00:00+01:00",
+"fin": "2026-12-12T23:59:59+01:00",
+"lugar": "CIP Molí d’en Rata",
+"descripcion": "A les 18 h, al CIP Molí d’en rata",
+"url": "https://www.ripollet.cat/actualitat/agenda/el-museu-dona-joc-201cjoc-de-rol201d"
+},
+{
+"titulo": "Focs artificials sense soroll",
+"inicio": "2026-12-12T20:30:00+01:00",
+"fin": "2026-12-12T23:59:59+01:00",
+"lugar": "Pistes de l'ESBAR",
+"descripcion": "A les 20.30 h, a les pistes de l’ESBAR",
+"url": "https://www.ripollet.cat/actualitat/agenda/focs-artificials-sense-soroll"
+},
+{
+"titulo": "44è Cros Vila de Ripollet + Cros Local i Comarcal Escolar",
+"inicio": "2026-12-13T09:30:00+01:00",
+"fin": "2026-12-13T23:59:59+01:00",
+"lugar": "Parc dels Pinetons de Ripolllet",
+"descripcion": "A les 9.30 h, al parc dels Pinetons",
+"url": "https://www.ripollet.cat/actualitat/agenda/44e-cros-vila-de-ripollet-cros-local-i-comarcal-escolar"
+},
+{
+"titulo": "Arriba el Nadal i anem al bosc",
+"inicio": "2026-12-13T10:00:00+01:00",
+"fin": "2026-12-13T14:00:00+01:00",
+"lugar": "Parc d'Oriol Martorell",
+"descripcion": "De 10 a 14 h, al parc d’Oriol Martorell",
+"url": "https://www.ripollet.cat/actualitat/agenda/arriba-el-nadal-i-anem-al-bosc"
 },
 {
 "titulo": "Nova edició de la Binga Musical Nadalenca de Dones per Can Mas",
@@ -162,12 +122,60 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres-1"
 },
 {
-"titulo": "Els Pastorets de Ripollet, de Folch i Torres",
-"inicio": "2026-12-26T19:00:00+01:00",
-"fin": "2026-12-26T23:59:59+01:00",
-"lugar": "Centre Parroquial de Ripollet",
-"descripcion": "Dissabte 26 de desembre, a les 19 h, al Centre Parroquial de Ripollet. de Ripollet.",
-"url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres-2"
+"titulo": "Jam Session",
+"inicio": "2026-12-13T18:00:00+01:00",
+"fin": "2026-12-13T22:00:00+01:00",
+"lugar": "El Local",
+"descripcion": "De 18 a 22 h, a El Local Acte gratuït.",
+"url": "https://www.ripollet.cat/actualitat/agenda/jam-session"
+},
+{
+"titulo": "Sorteig de Nadal al Mercat Municipal",
+"inicio": "2026-12-14T00:00:00+01:00",
+"fin": "2026-12-14T23:59:59+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "Mercat Municipal de Ripollet",
+"url": "https://www.ripollet.cat/actualitat/agenda/sorteig-de-nadal-al-mercat-municipal"
+},
+{
+"titulo": "Concert escolar de nadales i xocolatada solidària",
+"inicio": "2026-12-14T15:00:00+01:00",
+"fin": "2026-12-14T23:59:59+01:00",
+"lugar": "Fedac Ripollet",
+"descripcion": "A les 15 h, a la capella de FEDAC",
+"url": "https://www.ripollet.cat/actualitat/agenda/concert-escolar-de-nadales-i-xocolatada-solidaria"
+},
+{
+"titulo": "Cafè Literari: La mujer que llora",
+"inicio": "2026-12-14T16:30:00+01:00",
+"fin": "2026-12-14T17:30:00+01:00",
+"lugar": "Centre Cultural de Ripollet",
+"descripcion": "A les 16.30 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/cafe-literari-la-mujer-que-llora"
+},
+{
+"titulo": "Llegir el Teatre: L’herència, de Matthew López",
+"inicio": "2026-12-14T18:30:00+01:00",
+"fin": "2026-12-14T19:30:00+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/llegir-el-teatre-l2019herencia-de-matthew-lopez"
+},
+{
+"titulo": "Donació de sang",
+"inicio": "2026-12-16T17:00:00+01:00",
+"fin": "2026-12-16T18:00:00+01:00",
+"lugar": "Centre Cultural",
+"descripcion": "A les 17 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/donacio-de-sang-45"
+},
+{
+"titulo": "Il·lustra viatjant pel món: Shaun Tan (Austràlia)",
+"inicio": "2026-12-16T17:30:00+01:00",
+"fin": "2026-12-16T18:30:00+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 17.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/il-lustra-viatjant-pel-mon-shaun-tan-australia"
 }
 ]
 }
