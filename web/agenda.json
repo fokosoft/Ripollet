@@ -2,14 +2,6 @@
 "fuente": "Agenda de ripollet.cat",
 "actos": [
 {
-"titulo": "Montserrat: “Visites inesperades”, Museu i Escolania",
-"inicio": "2026-12-08T09:00:00+01:00",
-"fin": "2026-12-08T23:59:59+01:00",
-"lugar": "",
-"descripcion": "Sortida a les 9 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/montserrat-201cvisites-inesperades201d-museu-i-escolania-1"
-},
-{
 "titulo": "Comprar a Ripollet aquest Nadal pot tenir premi: un viatge a Disneyland París.",
 "inicio": "2026-12-09T00:00:00+01:00",
 "fin": "2027-01-05T23:59:59+01:00",
@@ -240,6 +232,14 @@
 "lugar": "Biblioteca Municipal de Ripollet",
 "descripcion": "A les 17.30 h, a la Biblioteca Municipal",
 "url": "https://www.ripollet.cat/actualitat/agenda/il-lustra-viatjant-pel-mon-shaun-tan-australia"
+},
+{
+"titulo": "Club de Novel·la: I del cel van caure pomes, de Nariné Abgarian",
+"inicio": "2026-12-16T18:30:00+01:00",
+"fin": "2026-12-16T23:59:59+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/club-de-novel-la-i-del-cel-van-caure-pomes-de-narine-abgarian"
 }
 ]
 }
