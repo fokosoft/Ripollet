@@ -10,52 +10,12 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Taller de manualitats",
-"inicio": "2026-12-11T17:30:00+01:00",
-"fin": "2026-12-11T19:30:00+01:00",
-"lugar": "",
-"descripcion": "De 17.30 a 19.30 h, al Mercat Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-manualitats-1"
-},
-{
 "titulo": "Els Pastorets de Ripollet, de Folch i Torres",
 "inicio": "2026-12-12T00:00:00+01:00",
 "fin": "2026-12-12T23:59:59+01:00",
 "lugar": "Centre Parroquial de Ripollet",
 "descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
-},
-{
-"titulo": "Cuina en família: “Galetes de Nadal decorades i corones salades”",
-"inicio": "2026-12-12T10:00:00+01:00",
-"fin": "2026-12-12T12:00:00+01:00",
-"lugar": "Centre Cultural de Ripollet",
-"descripcion": "De 10 a 12 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/cuina-en-familia-201cgaletes-de-nadal-decorades-i-corones-salades201d"
-},
-{
-"titulo": "Taller de polseres infantil i pinta-cares",
-"inicio": "2026-12-12T11:00:00+01:00",
-"fin": "2026-12-12T13:00:00+01:00",
-"lugar": "Mercat municipal de Ripollet",
-"descripcion": "D’11 a 13 h, al Mercat Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-polseres-infantil-i-pinta-cares-1"
-},
-{
-"titulo": "Posa’t les banyes amb la Marató",
-"inicio": "2026-12-12T11:00:00+01:00",
-"fin": "2026-12-12T12:00:00+01:00",
-"lugar": "",
-"descripcion": "A les 11 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/posa2019t-les-banyes-amb-la-marato-1"
-},
-{
-"titulo": "Taller de centres de taula de Nadal",
-"inicio": "2026-12-12T11:00:00+01:00",
-"fin": "2026-12-12T13:00:00+01:00",
-"lugar": "Mercat municipal de Ripollet",
-"descripcion": "D’11 a 13 h, al Mercat Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-centres-de-taula-de-nadal"
 },
 {
 "titulo": "El Quinto de Diables",
@@ -240,6 +200,46 @@
 "lugar": "Centre Cívic Can Clos",
 "descripcion": "De 17.30 a 18.30 h i de 18.30 a 19.30 h, al parc de la Xemeneia",
 "url": "https://www.ripollet.cat/actualitat/agenda/taller-de-tio-1"
+},
+{
+"titulo": "Presentació dels equips del FS Ripollet",
+"inicio": "2026-12-18T17:30:00+01:00",
+"fin": "2026-12-18T18:30:00+01:00",
+"lugar": "Pavelló Municipal d'Esports Joan Creus",
+"descripcion": "De 17.30 h, al Pavelló Municipal d’Esports Joan Creus",
+"url": "https://www.ripollet.cat/actualitat/agenda/presentacio-dels-equips-del-fs-ripollet"
+},
+{
+"titulo": "Concert escolar: Get Loud",
+"inicio": "2026-12-18T17:30:00+01:00",
+"fin": "2026-12-18T23:59:59+01:00",
+"lugar": "Escola Fedac Ripollet",
+"descripcion": "A les 17.30 h, a FEDAC",
+"url": "https://www.ripollet.cat/actualitat/agenda/concert-escolar-get-loud-1"
+},
+{
+"titulo": "Taller de pinta-cares  i maquillatge",
+"inicio": "2026-12-18T18:00:00+01:00",
+"fin": "2026-12-18T19:00:00+01:00",
+"lugar": "",
+"descripcion": "A les 18 h, al parc de la Xemeneia",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-pinta-cares-i-maquillatge"
+},
+{
+"titulo": "Panera i festival, combo ideal!",
+"inicio": "2026-12-18T18:00:00+01:00",
+"fin": "2026-12-18T19:00:00+01:00",
+"lugar": "El Local",
+"descripcion": "De 18 a 22 h, a El Local",
+"url": "https://www.ripollet.cat/actualitat/agenda/panera-i-festival-combo-ideal-1"
+},
+{
+"titulo": "Concert de Nadal amb la Kaimerata",
+"inicio": "2026-12-18T20:30:00+01:00",
+"fin": "2026-12-18T23:59:59+01:00",
+"lugar": "Església de Sant Esteve",
+"descripcion": "A les 20.30 h, a l’església de Sant Esteve",
+"url": "https://www.ripollet.cat/actualitat/agenda/concert-de-nadal-amb-la-kaimerata"
 }
 ]
 }
