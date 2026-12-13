@@ -11,51 +11,11 @@
 },
 {
 "titulo": "Els Pastorets de Ripollet, de Folch i Torres",
-"inicio": "2026-12-12T00:00:00+01:00",
-"fin": "2026-12-12T23:59:59+01:00",
+"inicio": "2026-12-13T00:00:00+01:00",
+"fin": "2026-12-13T23:59:59+01:00",
 "lugar": "Centre Parroquial de Ripollet",
 "descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
-},
-{
-"titulo": "El Quinto de Diables",
-"inicio": "2026-12-12T12:00:00+01:00",
-"fin": "2026-12-12T21:00:00+01:00",
-"lugar": "Centre Cultural de Ripollet",
-"descripcion": "De 21 a 02 h, a la Sala d’Actes del Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/el-quinto-de-diables"
-},
-{
-"titulo": "Inauguració de la 47a Exposició de Pessebre",
-"inicio": "2026-12-12T17:30:00+01:00",
-"fin": "2026-12-12T18:30:00+01:00",
-"lugar": "Seu de l'Agrupació Pessebristes de Ripollet",
-"descripcion": "A les 17.30 h, a la seu de l’Agrupació Pessebristes de Ripollet",
-"url": "https://www.ripollet.cat/actualitat/agenda/inauguracio-de-la-47a-exposicio-de-pessebre"
-},
-{
-"titulo": "Mostra d’Art Inclusiu",
-"inicio": "2026-12-12T18:00:00+01:00",
-"fin": "2026-12-12T23:59:59+01:00",
-"lugar": "Escola Pinetons",
-"descripcion": "A les 18 h, a l’Escola Pinetons",
-"url": "https://www.ripollet.cat/actualitat/agenda/mostra-d2019art-inclusiu"
-},
-{
-"titulo": "El Museu dona joc: “Joc de rol”",
-"inicio": "2026-12-12T18:00:00+01:00",
-"fin": "2026-12-12T23:59:59+01:00",
-"lugar": "CIP Molí d’en Rata",
-"descripcion": "A les 18 h, al CIP Molí d’en rata",
-"url": "https://www.ripollet.cat/actualitat/agenda/el-museu-dona-joc-201cjoc-de-rol201d"
-},
-{
-"titulo": "Focs artificials sense soroll",
-"inicio": "2026-12-12T20:30:00+01:00",
-"fin": "2026-12-12T23:59:59+01:00",
-"lugar": "Pistes de l'ESBAR",
-"descripcion": "A les 20.30 h, a les pistes de l’ESBAR",
-"url": "https://www.ripollet.cat/actualitat/agenda/focs-artificials-sense-soroll"
 },
 {
 "titulo": "44è Cros Vila de Ripollet + Cros Local i Comarcal Escolar",
@@ -64,22 +24,6 @@
 "lugar": "Parc dels Pinetons de Ripolllet",
 "descripcion": "A les 9.30 h, al parc dels Pinetons",
 "url": "https://www.ripollet.cat/actualitat/agenda/44e-cros-vila-de-ripollet-cros-local-i-comarcal-escolar"
-},
-{
-"titulo": "Arriba el Nadal i anem al bosc",
-"inicio": "2026-12-13T10:00:00+01:00",
-"fin": "2026-12-13T14:00:00+01:00",
-"lugar": "Parc d'Oriol Martorell",
-"descripcion": "De 10 a 14 h, al parc d’Oriol Martorell",
-"url": "https://www.ripollet.cat/actualitat/agenda/arriba-el-nadal-i-anem-al-bosc"
-},
-{
-"titulo": "Taller de gegants i venda de calendaris",
-"inicio": "2026-12-13T11:00:00+01:00",
-"fin": "2026-12-13T14:00:00+01:00",
-"lugar": "",
-"descripcion": "A les 11 h, davant el Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-gegants-i-venda-de-calendaris"
 },
 {
 "titulo": "Nova edició de la Binga Musical Nadalenca de Dones per Can Mas",
@@ -240,6 +184,62 @@
 "lugar": "Església de Sant Esteve",
 "descripcion": "A les 20.30 h, a l’església de Sant Esteve",
 "url": "https://www.ripollet.cat/actualitat/agenda/concert-de-nadal-amb-la-kaimerata"
+},
+{
+"titulo": "Senderisme: Sender de Taradell",
+"inicio": "2026-12-19T00:00:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "",
+"descripcion": "Pel matí, a Taradell",
+"url": "https://www.ripollet.cat/actualitat/agenda/senderisme-sender-de-taradell"
+},
+{
+"titulo": "2a Trobada de Vespes i Sidecars de Ripollet",
+"inicio": "2026-12-19T09:00:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "Recinte firal de Ripollet",
+"descripcion": "A partir de les 9 h, al recinte firal",
+"url": "https://www.ripollet.cat/actualitat/agenda/2a-trobada-de-vespes-i-sidecars-de-ripollet-1"
+},
+{
+"titulo": "Experiments científics en família: “Cervells: què tinc al coco?”",
+"inicio": "2026-12-19T10:30:00+01:00",
+"fin": "2026-12-19T12:00:00+01:00",
+"lugar": "Centre Cultural de Ripollet",
+"descripcion": "De 10.30 a 12h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/experiments-cientifics-en-familia-201ccervells-que-tinc-al-coco-201d"
+},
+{
+"titulo": "Taller de polseres infantil i pinta-cares",
+"inicio": "2026-12-19T11:00:00+01:00",
+"fin": "2026-12-19T13:00:00+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "D’11 a 13 h, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-polseres-infantil-i-pinta-cares-2"
+},
+{
+"titulo": "Gala de Nadal de Patinatge",
+"inicio": "2026-12-19T17:30:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "Pavelló Municipal d'Esports Joan Creus",
+"descripcion": "A les 17.30 h, al Pavelló Municipal d’Esports Joan Creus",
+"url": "https://www.ripollet.cat/actualitat/agenda/gala-de-nadal-de-patinatge"
+},
+{
+"titulo": "Juga amb la història  Fem decoracions nadalenques",
+"inicio": "2026-12-19T18:00:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "CIP Molí d’en Rata",
+"descripcion": "A les 18.00 hores, al Cip Molí d'En Rata",
+"url": "https://www.ripollet.cat/actualitat/agenda/juga-amb-la-historia-fem-decoracions-nadalenques"
+},
+{
+"titulo": "4a Papanoelada Motera",
+"inicio": "2026-12-19T18:30:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "Recinte firal de Ripollet",
+"descripcion": "A les 18.30 h, al recinte firal",
+"url": "https://www.ripollet.cat/actualitat/agenda/4a-papanoelada-motera-1"
 }
 ]
 }
