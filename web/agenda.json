@@ -10,54 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Els Pastorets de Ripollet, de Folch i Torres",
-"inicio": "2026-12-13T00:00:00+01:00",
-"fin": "2026-12-13T23:59:59+01:00",
-"lugar": "Centre Parroquial de Ripollet",
-"descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
-"url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
-},
-{
-"titulo": "44è Cros Vila de Ripollet + Cros Local i Comarcal Escolar",
-"inicio": "2026-12-13T09:30:00+01:00",
-"fin": "2026-12-13T23:59:59+01:00",
-"lugar": "Parc dels Pinetons de Ripolllet",
-"descripcion": "A les 9.30 h, al parc dels Pinetons",
-"url": "https://www.ripollet.cat/actualitat/agenda/44e-cros-vila-de-ripollet-cros-local-i-comarcal-escolar"
-},
-{
-"titulo": "Nova edició de la Binga Musical Nadalenca de Dones per Can Mas",
-"inicio": "2026-12-13T12:00:00+01:00",
-"fin": "2026-12-13T23:59:59+01:00",
-"lugar": "Parc Primer de Maig de Ripollet",
-"descripcion": "A  les 12 h, al Parc del Primer de Maig, Ripollet.",
-"url": "https://www.ripollet.cat/actualitat/agenda/nova-edicio-de-la-binga-musical-nadalenca-de-dones-per-can-mas"
-},
-{
-"titulo": "Els Pastorets de Ripollet, de Folch i Torres",
-"inicio": "2026-12-13T12:00:00+01:00",
-"fin": "2026-12-13T23:59:59+01:00",
-"lugar": "Centre Parroquial de Ripollet",
-"descripcion": "13 i 20 de desembre, a les 12 h, al Casal Parroquial  .",
-"url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres-1"
-},
-{
-"titulo": "Jam Session",
-"inicio": "2026-12-13T18:00:00+01:00",
-"fin": "2026-12-13T22:00:00+01:00",
-"lugar": "El Local",
-"descripcion": "De 18 a 22 h, a El Local Acte gratuït.",
-"url": "https://www.ripollet.cat/actualitat/agenda/jam-session"
-},
-{
-"titulo": "Sorteig de Nadal al Mercat Municipal",
-"inicio": "2026-12-14T00:00:00+01:00",
-"fin": "2026-12-14T23:59:59+01:00",
-"lugar": "Mercat municipal de Ripollet",
-"descripcion": "Mercat Municipal de Ripollet",
-"url": "https://www.ripollet.cat/actualitat/agenda/sorteig-de-nadal-al-mercat-municipal"
-},
-{
 "titulo": "Concert escolar de nadales i xocolatada solidària",
 "inicio": "2026-12-14T15:00:00+01:00",
 "fin": "2026-12-14T23:59:59+01:00",
@@ -110,7 +62,7 @@
 "inicio": "2026-12-17T18:00:00+01:00",
 "fin": "2026-12-17T19:00:00+01:00",
 "lugar": "Plaça de la Torre de l'Argentera",
-"descripcion": "De 18 a 19 h, a la pl. de la Torre l’Argentera",
+"descripcion": "De 18 a 19 h, al Bosc Màgic",
 "url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac-4"
 },
 {
@@ -186,6 +138,14 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/concert-de-nadal-amb-la-kaimerata"
 },
 {
+"titulo": "Els Pastorets de Ripollet, de Folch i Torres",
+"inicio": "2026-12-19T00:00:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "Centre Parroquial de Ripollet",
+"descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
+"url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
+},
+{
 "titulo": "Senderisme: Sender de Taradell",
 "inicio": "2026-12-19T00:00:00+01:00",
 "fin": "2026-12-19T23:59:59+01:00",
@@ -240,6 +200,38 @@
 "lugar": "Recinte firal de Ripollet",
 "descripcion": "A les 18.30 h, al recinte firal",
 "url": "https://www.ripollet.cat/actualitat/agenda/4a-papanoelada-motera-1"
+},
+{
+"titulo": "Tió de Nadal",
+"inicio": "2026-12-20T09:30:00+01:00",
+"fin": "2026-12-20T14:00:00+01:00",
+"lugar": "Rambla de Sant Esteve de Ripollet",
+"descripcion": "De 9.30 a 14 h, a la rbla. de Sant Esteve (entre els c. del Sol i Nou)",
+"url": "https://www.ripollet.cat/actualitat/agenda/tio-de-nadal"
+},
+{
+"titulo": "Visita guiada al Molí d’en Rata",
+"inicio": "2026-12-20T11:00:00+01:00",
+"fin": "2026-12-20T12:00:00+01:00",
+"lugar": "CIP Molí d’en Rata",
+"descripcion": "A les 11.00 hores, Cip Molí d'En Rata",
+"url": "https://www.ripollet.cat/actualitat/agenda/visita-guiada-al-moli-d2019en-rata-1"
+},
+{
+"titulo": "Festa de Nadal",
+"inicio": "2026-12-20T18:00:00+01:00",
+"fin": "2026-12-20T22:00:00+01:00",
+"lugar": "El Local",
+"descripcion": "De 18 a 22 h, a El Local",
+"url": "https://www.ripollet.cat/actualitat/agenda/festa-de-nadal"
+},
+{
+"titulo": "La Banda toca nadales als barris",
+"inicio": "2026-12-21T17:45:00+01:00",
+"fin": "2026-12-21T23:59:59+01:00",
+"lugar": "Parc de Rizal de Ripollet",
+"descripcion": "De 17.45 a 19.15 h  Recorregut urbà, del parc de Rizal a Joan Abad",
+"url": "https://www.ripollet.cat/actualitat/agenda/la-banda-toca-nadales-als-barris"
 }
 ]
 }
