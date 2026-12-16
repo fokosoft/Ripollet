@@ -10,30 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Concert escolar de nadales i xocolatada solidària",
-"inicio": "2026-12-14T15:00:00+01:00",
-"fin": "2026-12-14T23:59:59+01:00",
-"lugar": "Fedac Ripollet",
-"descripcion": "A les 15 h, a la capella de FEDAC",
-"url": "https://www.ripollet.cat/actualitat/agenda/concert-escolar-de-nadales-i-xocolatada-solidaria"
-},
-{
-"titulo": "Cafè Literari: La mujer que llora",
-"inicio": "2026-12-14T16:30:00+01:00",
-"fin": "2026-12-14T17:30:00+01:00",
-"lugar": "Centre Cultural de Ripollet",
-"descripcion": "A les 16.30 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/cafe-literari-la-mujer-que-llora"
-},
-{
-"titulo": "Llegir el Teatre: L’herència, de Matthew López",
-"inicio": "2026-12-14T18:30:00+01:00",
-"fin": "2026-12-14T19:30:00+01:00",
-"lugar": "Biblioteca Municipal de Ripollet",
-"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/llegir-el-teatre-l2019herencia-de-matthew-lopez"
-},
-{
 "titulo": "Donació de sang",
 "inicio": "2026-12-16T17:00:00+01:00",
 "fin": "2026-12-16T18:00:00+01:00",
@@ -61,7 +37,7 @@
 "titulo": "Per Nadal, diversió... a sac!",
 "inicio": "2026-12-17T18:00:00+01:00",
 "fin": "2026-12-17T19:00:00+01:00",
-"lugar": "Plaça de la Torre de l'Argentera",
+"lugar": "Bosc Màgic",
 "descripcion": "De 18 a 19 h, al Bosc Màgic",
 "url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac-4"
 },
@@ -232,6 +208,38 @@
 "lugar": "Parc de Rizal de Ripollet",
 "descripcion": "De 17.45 a 19.15 h  Recorregut urbà, del parc de Rizal a Joan Abad",
 "url": "https://www.ripollet.cat/actualitat/agenda/la-banda-toca-nadales-als-barris"
+},
+{
+"titulo": "El Pare Noel i el Grinch visiten el Mercat Municipal",
+"inicio": "2026-12-22T00:00:00+01:00",
+"fin": "2026-12-22T23:59:59+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "Pel matí, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/el-pare-noel-i-el-grinch-visiten-el-mercat-municipal"
+},
+{
+"titulo": "Trobada Pickleball JESA",
+"inicio": "2026-12-22T10:00:00+01:00",
+"fin": "2026-12-22T23:59:59+01:00",
+"lugar": "Pavelló Municipal d'Esports Joan Creus",
+"descripcion": "A les 10 h, al Pavelló Municipal d’Esports Joan Creus",
+"url": "https://www.ripollet.cat/actualitat/agenda/trobada-pickleball-jesa"
+},
+{
+"titulo": "Sorteig de Nadal al Mercat Municipal",
+"inicio": "2026-12-24T00:00:00+01:00",
+"fin": "2026-12-24T23:59:59+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "Horari a determinar",
+"url": "https://www.ripollet.cat/actualitat/agenda/sorteig-de-nadal-al-mercat-municipal-2"
+},
+{
+"titulo": "Nadal a El Local",
+"inicio": "2026-12-24T23:00:00+01:00",
+"fin": "2026-12-24T23:59:59+01:00",
+"lugar": "El Local de Ripollet",
+"descripcion": "A partir de les 23 h, a El Local",
+"url": "https://www.ripollet.cat/actualitat/agenda/nadal-a-el-local-1"
 }
 ]
 }
