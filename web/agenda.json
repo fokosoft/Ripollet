@@ -10,30 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Donació de sang",
-"inicio": "2026-12-16T17:00:00+01:00",
-"fin": "2026-12-16T18:00:00+01:00",
-"lugar": "Centre Cultural",
-"descripcion": "A les 17 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/donacio-de-sang-45"
-},
-{
-"titulo": "Il·lustra viatjant pel món: Shaun Tan (Austràlia)",
-"inicio": "2026-12-16T17:30:00+01:00",
-"fin": "2026-12-16T18:30:00+01:00",
-"lugar": "Biblioteca Municipal de Ripollet",
-"descripcion": "A les 17.30 h, a la Biblioteca Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/il-lustra-viatjant-pel-mon-shaun-tan-australia"
-},
-{
-"titulo": "Club de Novel·la: I del cel van caure pomes, de Nariné Abgarian",
-"inicio": "2026-12-16T18:30:00+01:00",
-"fin": "2026-12-16T23:59:59+01:00",
-"lugar": "Biblioteca Municipal de Ripollet",
-"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/club-de-novel-la-i-del-cel-van-caure-pomes-de-narine-abgarian"
-},
-{
 "titulo": "Per Nadal, diversió... a sac!",
 "inicio": "2026-12-17T18:00:00+01:00",
 "fin": "2026-12-17T19:00:00+01:00",
@@ -240,6 +216,30 @@
 "lugar": "El Local de Ripollet",
 "descripcion": "A partir de les 23 h, a El Local",
 "url": "https://www.ripollet.cat/actualitat/agenda/nadal-a-el-local-1"
+},
+{
+"titulo": "El Quinto de Diables",
+"inicio": "2026-12-25T21:00:00+01:00",
+"fin": "2026-12-25T23:59:59+01:00",
+"lugar": "Pistes de l'ESBAR",
+"descripcion": "De 21 a 02 h, a la carpa de Nadal de les pistes de l’ESBAR",
+"url": "https://www.ripollet.cat/actualitat/agenda/el-quinto-de-diables-1"
+},
+{
+"titulo": "Sant Esteve a El Local",
+"inicio": "2026-12-26T18:00:00+01:00",
+"fin": "2026-12-26T22:00:00+01:00",
+"lugar": "El Local",
+"descripcion": "De 18 a 22 h, a El Local",
+"url": "https://www.ripollet.cat/actualitat/agenda/sant-esteve-a-el-local-1"
+},
+{
+"titulo": "Els Pastorets de Ripollet, de Folch i Torres",
+"inicio": "2026-12-26T19:00:00+01:00",
+"fin": "2026-12-26T23:59:59+01:00",
+"lugar": "Centre Parroquial de Ripollet",
+"descripcion": "Dissabte 26 de desembre, a les 19 h, al Centre Parroquial de Ripollet. de Ripollet.",
+"url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres-2"
 }
 ]
 }
