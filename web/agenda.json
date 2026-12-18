@@ -10,38 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Per Nadal, diversió... a sac!",
-"inicio": "2026-12-17T18:00:00+01:00",
-"fin": "2026-12-17T19:00:00+01:00",
-"lugar": "Bosc Màgic",
-"descripcion": "De 18 a 19 h, al Bosc Màgic",
-"url": "https://www.ripollet.cat/actualitat/agenda/per-nadal-diversio-a-sac-4"
-},
-{
-"titulo": "El Museu endolceix les festes: “El torró, el rei del Nadal”",
-"inicio": "2026-12-17T18:00:00+01:00",
-"fin": "2026-12-17T23:59:59+01:00",
-"lugar": "CIP Molí d’en Rata",
-"descripcion": "A les 18 h, al CIP Molí d’en Rata",
-"url": "https://www.ripollet.cat/actualitat/agenda/el-museu-endolceix-les-festes-201cel-torro-el-rei-del-nadal201d"
-},
-{
-"titulo": "Nits de Música: El desconcert de Nadal",
-"inicio": "2026-12-17T19:00:00+01:00",
-"fin": "2026-12-17T23:59:59+01:00",
-"lugar": "Centre Cultural",
-"descripcion": "A les 19 h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/nits-de-musica-el-desconcert-de-nadal-3"
-},
-{
-"titulo": "Club Còmic: Akira, de Katsuhiro Otomo",
-"inicio": "2026-12-17T19:00:00+01:00",
-"fin": "2026-12-17T20:00:00+01:00",
-"lugar": "Biblioteca Municipal de Ripollet",
-"descripcion": "A les 19 h, a la Biblioteca Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/club-comic-akira-de-katsuhiro-otomo-1"
-},
-{
 "titulo": "Taller de Tió",
 "inicio": "2026-12-18T17:30:00+01:00",
 "fin": "2026-12-18T23:59:59+01:00",
@@ -240,6 +208,38 @@
 "lugar": "Centre Parroquial de Ripollet",
 "descripcion": "Dissabte 26 de desembre, a les 19 h, al Centre Parroquial de Ripollet. de Ripollet.",
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres-2"
+},
+{
+"titulo": "El Quinto de Diables",
+"inicio": "2026-12-26T21:00:00+01:00",
+"fin": "2026-12-26T23:59:59+01:00",
+"lugar": "Pistes de l'ESBAR",
+"descripcion": "De 21 a 02 h, a la carpa de Nadal de les pistes de l’ESBAR",
+"url": "https://www.ripollet.cat/actualitat/agenda/el-quinto-de-diables-3"
+},
+{
+"titulo": "Salta pel Nadal!",
+"inicio": "2026-12-27T10:00:00+01:00",
+"fin": "2026-12-27T20:00:00+01:00",
+"lugar": "Escola Anselm Clavé de Ripollet",
+"descripcion": "De 10 a 13 h i de 17 a 20 h, al pati de l’Escola Anselm Clavé",
+"url": "https://www.ripollet.cat/actualitat/agenda/salta-pel-nadal-1"
+},
+{
+"titulo": "Recollida de cartes de Reis",
+"inicio": "2026-12-27T11:00:00+01:00",
+"fin": "2026-12-27T23:59:59+01:00",
+"lugar": "plaça de Pere Quart",
+"descripcion": "A partir de les 11 h, a la pl. de Pere Quart",
+"url": "https://www.ripollet.cat/actualitat/agenda/recollida-de-cartes-de-reis-2"
+},
+{
+"titulo": "Tardeo nadalenc",
+"inicio": "2026-12-27T18:00:00+01:00",
+"fin": "2026-12-27T22:00:00+01:00",
+"lugar": "Plaça de Joan Abad",
+"descripcion": "De 18 a 22 h, a la pl. de Joan Abad",
+"url": "https://www.ripollet.cat/actualitat/agenda/tardeo-nadalenc-1"
 }
 ]
 }
