@@ -10,54 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Taller de Tió",
-"inicio": "2026-12-18T17:30:00+01:00",
-"fin": "2026-12-18T23:59:59+01:00",
-"lugar": "Centre Cívic Can Clos",
-"descripcion": "De 17.30 a 18.30 h i de 18.30 a 19.30 h, al parc de la Xemeneia",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-tio-1"
-},
-{
-"titulo": "Presentació dels equips del FS Ripollet",
-"inicio": "2026-12-18T17:30:00+01:00",
-"fin": "2026-12-18T18:30:00+01:00",
-"lugar": "Pavelló Municipal d'Esports Joan Creus",
-"descripcion": "De 17.30 h, al Pavelló Municipal d’Esports Joan Creus",
-"url": "https://www.ripollet.cat/actualitat/agenda/presentacio-dels-equips-del-fs-ripollet"
-},
-{
-"titulo": "Concert escolar: Get Loud",
-"inicio": "2026-12-18T17:30:00+01:00",
-"fin": "2026-12-18T23:59:59+01:00",
-"lugar": "Escola Fedac Ripollet",
-"descripcion": "A les 17.30 h, a FEDAC",
-"url": "https://www.ripollet.cat/actualitat/agenda/concert-escolar-get-loud-1"
-},
-{
-"titulo": "Taller de pinta-cares  i maquillatge",
-"inicio": "2026-12-18T18:00:00+01:00",
-"fin": "2026-12-18T19:00:00+01:00",
-"lugar": "",
-"descripcion": "A les 18 h, al parc de la Xemeneia",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-pinta-cares-i-maquillatge"
-},
-{
-"titulo": "Panera i festival, combo ideal!",
-"inicio": "2026-12-18T18:00:00+01:00",
-"fin": "2026-12-18T19:00:00+01:00",
-"lugar": "El Local",
-"descripcion": "De 18 a 22 h, a El Local",
-"url": "https://www.ripollet.cat/actualitat/agenda/panera-i-festival-combo-ideal-1"
-},
-{
-"titulo": "Concert de Nadal amb la Kaimerata",
-"inicio": "2026-12-18T20:30:00+01:00",
-"fin": "2026-12-18T23:59:59+01:00",
-"lugar": "Església de Sant Esteve",
-"descripcion": "A les 20.30 h, a l’església de Sant Esteve",
-"url": "https://www.ripollet.cat/actualitat/agenda/concert-de-nadal-amb-la-kaimerata"
-},
-{
 "titulo": "Els Pastorets de Ripollet, de Folch i Torres",
 "inicio": "2026-12-19T00:00:00+01:00",
 "fin": "2026-12-19T23:59:59+01:00",
@@ -80,6 +32,14 @@
 "lugar": "Recinte firal de Ripollet",
 "descripcion": "A partir de les 9 h, al recinte firal",
 "url": "https://www.ripollet.cat/actualitat/agenda/2a-trobada-de-vespes-i-sidecars-de-ripollet-1"
+},
+{
+"titulo": "Mercat de carrer de L’Economat del Barri",
+"inicio": "2026-12-19T10:30:00+01:00",
+"fin": "2026-12-19T23:59:59+01:00",
+"lugar": "Parc Massot Ripollet",
+"descripcion": "A partir de les 10.30 h, al parc Massot.",
+"url": "https://www.ripollet.cat/actualitat/agenda/mercat-de-carrer-de-l2019economat-del-barri"
 },
 {
 "titulo": "Experiments científics en família: “Cervells: què tinc al coco?”",
@@ -170,6 +130,14 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/trobada-pickleball-jesa"
 },
 {
+"titulo": "Dimarts, 22 de desembre Presentació del llibre ‘Se rueda’, de Jordi Rodríguez Ruiz",
+"inicio": "2026-12-22T18:30:00+01:00",
+"fin": "2026-12-22T23:59:59+01:00",
+"lugar": "Arxiu Municipal de Ripollet",
+"descripcion": "A les 18.30 h, a l’Arxiu Municipal (carrer de la Salut, 18).",
+"url": "https://www.ripollet.cat/actualitat/agenda/dimarts-22-de-desembre-presentacio-del-llibre-2018se-rueda2019-de-jordi-rodriguez-ruiz"
+},
+{
 "titulo": "Sorteig de Nadal al Mercat Municipal",
 "inicio": "2026-12-24T00:00:00+01:00",
 "fin": "2026-12-24T23:59:59+01:00",
@@ -218,14 +186,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/el-quinto-de-diables-3"
 },
 {
-"titulo": "Salta pel Nadal!",
-"inicio": "2026-12-27T10:00:00+01:00",
-"fin": "2026-12-27T20:00:00+01:00",
-"lugar": "Escola Anselm Clavé de Ripollet",
-"descripcion": "De 10 a 13 h i de 17 a 20 h, al pati de l’Escola Anselm Clavé",
-"url": "https://www.ripollet.cat/actualitat/agenda/salta-pel-nadal-1"
-},
-{
 "titulo": "Recollida de cartes de Reis",
 "inicio": "2026-12-27T11:00:00+01:00",
 "fin": "2026-12-27T23:59:59+01:00",
@@ -240,6 +200,46 @@
 "lugar": "Plaça de Joan Abad",
 "descripcion": "De 18 a 22 h, a la pl. de Joan Abad",
 "url": "https://www.ripollet.cat/actualitat/agenda/tardeo-nadalenc-1"
+},
+{
+"titulo": "Salta pel Nadal!",
+"inicio": "2026-12-28T10:00:00+01:00",
+"fin": "2026-12-28T20:00:00+01:00",
+"lugar": "Escola Anselm Clavé de Ripollet",
+"descripcion": "De 10 a 13 h i de 17 a 20 h, al pati de l’Escola Anselm Clavé",
+"url": "https://www.ripollet.cat/actualitat/agenda/salta-pel-nadal-1"
+},
+{
+"titulo": "Recollida de cartes de Reis",
+"inicio": "2026-12-28T17:30:00+01:00",
+"fin": "2026-12-28T23:59:59+01:00",
+"lugar": "Carretera de l'Estació Ripollet",
+"descripcion": "A les 17.30 h, a la ctra. de l’Estació",
+"url": "https://www.ripollet.cat/actualitat/agenda/recollida-de-cartes-de-reis-3"
+},
+{
+"titulo": "Festa de Cap d’Any infantil",
+"inicio": "2026-12-31T10:00:00+01:00",
+"fin": "2026-12-31T13:00:00+01:00",
+"lugar": "Plaça de Joan Abad",
+"descripcion": "De 10 a 13 h, a la pl. de Joan Abad",
+"url": "https://www.ripollet.cat/actualitat/agenda/festa-de-cap-d2019any-infantil"
+},
+{
+"titulo": "Festa de Cap d’Any de l’Aresta",
+"inicio": "2026-12-31T23:55:00+01:00",
+"fin": "2026-12-31T23:59:59+01:00",
+"lugar": "carpa de Nadal de les Pistes de l'ESBAR",
+"descripcion": "A partir de les 00.30 h, a la carpa de Nadal de les pistes de l’ESBAR",
+"url": "https://www.ripollet.cat/actualitat/agenda/festa-de-cap-d2019any-de-l2019aresta"
+},
+{
+"titulo": "Patge Reial",
+"inicio": "2027-01-02T00:00:00+01:00",
+"fin": "2027-01-02T23:59:59+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "Al matí, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/patge-reial-2"
 }
 ]
 }
