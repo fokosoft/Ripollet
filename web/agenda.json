@@ -11,75 +11,11 @@
 },
 {
 "titulo": "Els Pastorets de Ripollet, de Folch i Torres",
-"inicio": "2026-12-19T00:00:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
+"inicio": "2026-12-20T00:00:00+01:00",
+"fin": "2026-12-20T23:59:59+01:00",
 "lugar": "Centre Parroquial de Ripollet",
 "descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
 "url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
-},
-{
-"titulo": "Senderisme: Sender de Taradell",
-"inicio": "2026-12-19T00:00:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
-"lugar": "",
-"descripcion": "Pel matí, a Taradell",
-"url": "https://www.ripollet.cat/actualitat/agenda/senderisme-sender-de-taradell"
-},
-{
-"titulo": "2a Trobada de Vespes i Sidecars de Ripollet",
-"inicio": "2026-12-19T09:00:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
-"lugar": "Recinte firal de Ripollet",
-"descripcion": "A partir de les 9 h, al recinte firal",
-"url": "https://www.ripollet.cat/actualitat/agenda/2a-trobada-de-vespes-i-sidecars-de-ripollet-1"
-},
-{
-"titulo": "Mercat de carrer de L’Economat del Barri",
-"inicio": "2026-12-19T10:30:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
-"lugar": "Parc Massot Ripollet",
-"descripcion": "A partir de les 10.30 h, al parc Massot.",
-"url": "https://www.ripollet.cat/actualitat/agenda/mercat-de-carrer-de-l2019economat-del-barri"
-},
-{
-"titulo": "Experiments científics en família: “Cervells: què tinc al coco?”",
-"inicio": "2026-12-19T10:30:00+01:00",
-"fin": "2026-12-19T12:00:00+01:00",
-"lugar": "Centre Cultural de Ripollet",
-"descripcion": "De 10.30 a 12h, al Centre Cultural",
-"url": "https://www.ripollet.cat/actualitat/agenda/experiments-cientifics-en-familia-201ccervells-que-tinc-al-coco-201d"
-},
-{
-"titulo": "Taller de polseres infantil i pinta-cares",
-"inicio": "2026-12-19T11:00:00+01:00",
-"fin": "2026-12-19T13:00:00+01:00",
-"lugar": "Mercat municipal de Ripollet",
-"descripcion": "D’11 a 13 h, al Mercat Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/taller-de-polseres-infantil-i-pinta-cares-2"
-},
-{
-"titulo": "Gala de Nadal de Patinatge",
-"inicio": "2026-12-19T17:30:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
-"lugar": "Pavelló Municipal d'Esports Joan Creus",
-"descripcion": "A les 17.30 h, al Pavelló Municipal d’Esports Joan Creus",
-"url": "https://www.ripollet.cat/actualitat/agenda/gala-de-nadal-de-patinatge"
-},
-{
-"titulo": "Juga amb la història  Fem decoracions nadalenques",
-"inicio": "2026-12-19T18:00:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
-"lugar": "CIP Molí d’en Rata",
-"descripcion": "A les 18.00 hores, al Cip Molí d'En Rata",
-"url": "https://www.ripollet.cat/actualitat/agenda/juga-amb-la-historia-fem-decoracions-nadalenques"
-},
-{
-"titulo": "4a Papanoelada Motera",
-"inicio": "2026-12-19T18:30:00+01:00",
-"fin": "2026-12-19T23:59:59+01:00",
-"lugar": "Recinte firal de Ripollet",
-"descripcion": "A les 18.30 h, al recinte firal",
-"url": "https://www.ripollet.cat/actualitat/agenda/4a-papanoelada-motera-1"
 },
 {
 "titulo": "Tió de Nadal",
@@ -240,6 +176,70 @@
 "lugar": "Mercat municipal de Ripollet",
 "descripcion": "Al matí, al Mercat Municipal",
 "url": "https://www.ripollet.cat/actualitat/agenda/patge-reial-2"
+},
+{
+"titulo": "Pintacares gratuït",
+"inicio": "2027-01-02T00:00:00+01:00",
+"fin": "2027-01-02T23:59:59+01:00",
+"lugar": "Mercat municipal de Ripollet",
+"descripcion": "Al matí, al Mercat Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/pintacares-gratuit-1"
+},
+{
+"titulo": "Torneig de Bàsquet 3x3",
+"inicio": "2027-01-02T09:00:00+01:00",
+"fin": "2027-01-02T23:59:59+01:00",
+"lugar": "Pavelló Joan Creus",
+"descripcion": "A partir de les 9 h, al Pavelló Municipal d’Esports Joan Creus",
+"url": "https://www.ripollet.cat/actualitat/agenda/torneig-de-basquet-3x3-1"
+},
+{
+"titulo": "Torneig d’Hoquei 3x3",
+"inicio": "2027-01-02T09:00:00+01:00",
+"fin": "2027-01-02T23:59:59+01:00",
+"lugar": "Pista annexa del Pavelló Joan Creus",
+"descripcion": "A partir de les 9 h, a la pista annexa del Pavelló Municipal d’Esports Joan Creus.",
+"url": "https://www.ripollet.cat/actualitat/agenda/torneig-d2019hoquei-3x3"
+},
+{
+"titulo": "Nits de Música i Nit dels Pessebres: Nadales catalanes del segles XXIV",
+"inicio": "2027-01-02T20:00:00+01:00",
+"fin": "2027-01-02T21:00:00+01:00",
+"lugar": "Agrupació Pessebristes de Ripollet",
+"descripcion": "A les 20 h, a l’Agrupació Pessebristes de Ripollet",
+"url": "https://www.ripollet.cat/actualitat/agenda/nits-de-musica-i-nit-dels-pessebres-nadales-catalanes-del-segles-xxiv"
+},
+{
+"titulo": "Cavalcada de Reis",
+"inicio": "2027-01-05T17:30:00+01:00",
+"fin": "2027-01-05T23:59:59+01:00",
+"lugar": "Ripollet",
+"descripcion": "A partir de les 17.30 h, als carrers de Ripollet",
+"url": "https://www.ripollet.cat/actualitat/agenda/cavalcada-de-reis-4"
+},
+{
+"titulo": "Sorteig Panera de Reis",
+"inicio": "2027-01-05T20:00:00+01:00",
+"fin": "2027-01-05T23:59:59+01:00",
+"lugar": "El Local, carrer de Monturiol",
+"descripcion": "A les 20 h, a El Local",
+"url": "https://www.ripollet.cat/actualitat/agenda/sorteig-panera-de-reis-1"
+},
+{
+"titulo": "Nits de Música: Centenari de Marilyn Monroe",
+"inicio": "2027-01-07T19:00:00+01:00",
+"fin": "2027-01-07T23:59:59+01:00",
+"lugar": "Centre Cultural de Ripollet",
+"descripcion": "A les 19 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/nits-de-musica-centenari-de-marilyn-monroe"
+},
+{
+"titulo": "Sorteig de la campanya de Nadal I si sona la campana?",
+"inicio": "2027-01-07T21:00:00+01:00",
+"fin": "2027-01-07T23:59:59+01:00",
+"lugar": "Seu de la UCR",
+"descripcion": "A les a les 21 h, a la seu de la UCR",
+"url": "https://www.ripollet.cat/actualitat/agenda/sorteig-de-la-campanya-de-nadal-i-si-sona-la-campana"
 }
 ]
 }
