@@ -10,30 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "El Pare Noel i el Grinch visiten el Mercat Municipal",
-"inicio": "2026-12-22T00:00:00+01:00",
-"fin": "2026-12-22T23:59:59+01:00",
-"lugar": "Mercat municipal de Ripollet",
-"descripcion": "Pel matí, al Mercat Municipal",
-"url": "https://www.ripollet.cat/actualitat/agenda/el-pare-noel-i-el-grinch-visiten-el-mercat-municipal"
-},
-{
-"titulo": "Trobada Pickleball JESA",
-"inicio": "2026-12-22T10:00:00+01:00",
-"fin": "2026-12-22T23:59:59+01:00",
-"lugar": "Pavelló Municipal d'Esports Joan Creus",
-"descripcion": "A les 10 h, al Pavelló Municipal d’Esports Joan Creus",
-"url": "https://www.ripollet.cat/actualitat/agenda/trobada-pickleball-jesa"
-},
-{
-"titulo": "Dimarts, 22 de desembre Presentació del llibre ‘Se rueda’, de Jordi Rodríguez Ruiz",
-"inicio": "2026-12-22T18:30:00+01:00",
-"fin": "2026-12-22T23:59:59+01:00",
-"lugar": "Arxiu Municipal de Ripollet",
-"descripcion": "A les 18.30 h, a l’Arxiu Municipal (carrer de la Salut, 18).",
-"url": "https://www.ripollet.cat/actualitat/agenda/dimarts-22-de-desembre-presentacio-del-llibre-2018se-rueda2019-de-jordi-rodriguez-ruiz"
-},
-{
 "titulo": "Sorteig de Nadal al Mercat Municipal",
 "inicio": "2026-12-24T00:00:00+01:00",
 "fin": "2026-12-24T23:59:59+01:00",
@@ -240,6 +216,30 @@
 "lugar": "Biblioteca Municipal de Ripollet",
 "descripcion": "A les 11 h, a la Biblioteca Municipal",
 "url": "https://www.ripollet.cat/actualitat/agenda/club-jove-adult-as-de-picas-de-faridah-abike-iyimide"
+},
+{
+"titulo": "Cafè Literari: Luciérnagas, de Ana Maria Matute",
+"inicio": "2027-01-11T16:30:00+01:00",
+"fin": "2027-01-11T23:59:59+01:00",
+"lugar": "Centre Cultural de Ripollet",
+"descripcion": "A les 16.30 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/cafe-literari-luciernagas-de-ana-maria-matute"
+},
+{
+"titulo": "Book Club: The flood, by Michael McDowell",
+"inicio": "2027-01-11T18:30:00+01:00",
+"fin": "2027-01-11T23:59:59+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/book-club-the-flood-by-michael-mcdowell"
+},
+{
+"titulo": "Club Lectura Infantil Gomet Vermell: La meravellosa granja d’en McBroom, de Sid Fleischman",
+"inicio": "2027-01-12T17:15:00+01:00",
+"fin": "2027-01-12T18:15:00+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 17.15 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/club-lectura-infantil-gomet-vermell-la-meravellosa-granja-d2019en-mcbroom-de-sid-fleischman"
 }
 ]
 }
