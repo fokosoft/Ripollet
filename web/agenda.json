@@ -10,22 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Sorteig de Nadal al Mercat Municipal",
-"inicio": "2026-12-24T00:00:00+01:00",
-"fin": "2026-12-24T23:59:59+01:00",
-"lugar": "Mercat municipal de Ripollet",
-"descripcion": "Horari a determinar",
-"url": "https://www.ripollet.cat/actualitat/agenda/sorteig-de-nadal-al-mercat-municipal-2"
-},
-{
-"titulo": "Nadal a El Local",
-"inicio": "2026-12-24T23:00:00+01:00",
-"fin": "2026-12-24T23:59:59+01:00",
-"lugar": "El Local de Ripollet",
-"descripcion": "A partir de les 23 h, a El Local",
-"url": "https://www.ripollet.cat/actualitat/agenda/nadal-a-el-local-1"
-},
-{
 "titulo": "El Quinto de Diables",
 "inicio": "2026-12-25T21:00:00+01:00",
 "fin": "2026-12-25T23:59:59+01:00",
@@ -240,6 +224,22 @@
 "lugar": "Biblioteca Municipal de Ripollet",
 "descripcion": "A les 17.15 h, a la Biblioteca Municipal",
 "url": "https://www.ripollet.cat/actualitat/agenda/club-lectura-infantil-gomet-vermell-la-meravellosa-granja-d2019en-mcbroom-de-sid-fleischman"
+},
+{
+"titulo": "Assemblea de l’AV Maragall",
+"inicio": "2027-01-12T17:30:00+01:00",
+"fin": "2027-01-12T19:00:00+01:00",
+"lugar": "Centre Cívic Maragall",
+"descripcion": "De 17.30 a 19 h, al Centre Cívic Maragall",
+"url": "https://www.ripollet.cat/actualitat/agenda/assemblea-de-l2019av-maragall"
+},
+{
+"titulo": "Presentació i inauguració d’“Ubuntu”",
+"inicio": "2027-01-12T18:00:00+01:00",
+"fin": "2027-01-12T23:59:59+01:00",
+"lugar": "Centre Cultural de Ripollet",
+"descripcion": "A les 18 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/presentacio-i-inauguracio-d2019201cubuntu201d"
 }
 ]
 }
