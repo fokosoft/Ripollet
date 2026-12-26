@@ -10,14 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "El Quinto de Diables",
-"inicio": "2026-12-25T21:00:00+01:00",
-"fin": "2026-12-25T23:59:59+01:00",
-"lugar": "Pistes de l'ESBAR",
-"descripcion": "De 21 a 02 h, a la carpa de Nadal de les pistes de l’ESBAR",
-"url": "https://www.ripollet.cat/actualitat/agenda/el-quinto-de-diables-1"
-},
-{
 "titulo": "Sant Esteve a El Local",
 "inicio": "2026-12-26T18:00:00+01:00",
 "fin": "2026-12-26T22:00:00+01:00",
@@ -240,6 +232,14 @@
 "lugar": "Centre Cultural de Ripollet",
 "descripcion": "A les 18 h, al Centre Cultural",
 "url": "https://www.ripollet.cat/actualitat/agenda/presentacio-i-inauguracio-d2019201cubuntu201d"
+},
+{
+"titulo": "Club Lectura Infantil Gomet Verd: Cartes imprevistes, de Tina Vallès i Mercè Galí",
+"inicio": "2027-01-12T18:30:00+01:00",
+"fin": "2027-01-12T23:59:59+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 18.30 h, a la Biblioteca Municipal",
+"url": "https://www.ripollet.cat/actualitat/agenda/club-lectura-infantil-gomet-verd-cartes-imprevistes-de-tina-valles-i-merce-gali"
 }
 ]
 }
