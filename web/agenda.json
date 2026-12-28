@@ -10,30 +10,6 @@
 "url": "https://www.ripollet.cat/actualitat/agenda/comprar-a-ripollet-aquest-nadal-pot-tenir-premi-un-viatge-a-disneyland-paris"
 },
 {
-"titulo": "Els Pastorets de Ripollet, de Folch i Torres",
-"inicio": "2026-12-27T00:00:00+01:00",
-"fin": "2026-12-27T23:59:59+01:00",
-"lugar": "Centre Parroquial de Ripollet",
-"descripcion": "12, 13, 19, 20 i 27 de desembre, a les 18 h, al Casal Parroquial",
-"url": "https://www.ripollet.cat/actualitat/agenda/els-pastorets-de-ripollet-de-folch-i-torres"
-},
-{
-"titulo": "Recollida de cartes de Reis",
-"inicio": "2026-12-27T11:00:00+01:00",
-"fin": "2026-12-27T23:59:59+01:00",
-"lugar": "plaça de Pere Quart",
-"descripcion": "A partir de les 11 h, a la pl. de Pere Quart",
-"url": "https://www.ripollet.cat/actualitat/agenda/recollida-de-cartes-de-reis-2"
-},
-{
-"titulo": "Tardeo nadalenc",
-"inicio": "2026-12-27T18:00:00+01:00",
-"fin": "2026-12-27T22:00:00+01:00",
-"lugar": "Plaça de Joan Abad",
-"descripcion": "De 18 a 22 h, a la pl. de Joan Abad",
-"url": "https://www.ripollet.cat/actualitat/agenda/tardeo-nadalenc-1"
-},
-{
 "titulo": "Salta pel Nadal!",
 "inicio": "2026-12-28T10:00:00+01:00",
 "fin": "2026-12-28T20:00:00+01:00",
@@ -240,6 +216,22 @@
 "lugar": "Centre Cultural de Ripollet",
 "descripcion": "A les 18.30 h, al Centre Cultural",
 "url": "https://www.ripollet.cat/actualitat/agenda/presentacio-del-pla-de-lectura-municipal"
+},
+{
+"titulo": "Cinema en pantalla gran: Spiderman, creuant el multivers",
+"inicio": "2027-01-15T18:00:00+01:00",
+"fin": "2027-01-15T23:59:59+01:00",
+"lugar": "Centre Cultural de Ripollet",
+"descripcion": "A les 18 h, al Centre Cultural",
+"url": "https://www.ripollet.cat/actualitat/agenda/cinema-en-pantalla-gran-spiderman-creuant-el-multivers"
+},
+{
+"titulo": "Club de lectura – Paraules que curen",
+"inicio": "2027-01-26T11:00:00+01:00",
+"fin": "2027-01-26T23:59:59+01:00",
+"lugar": "Biblioteca Municipal de Ripollet",
+"descripcion": "A les 11 h a la Biblioteca Municipal de Ripollet",
+"url": "https://www.ripollet.cat/actualitat/agenda/dimarts-26-de-gener-club-de-lectura-2013-paraules-que-curen-1"
 }
 ]
 }
