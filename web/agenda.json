@@ -11,19 +11,11 @@
 },
 {
 "titulo": "Salta pel Nadal!",
-"inicio": "2026-12-28T10:00:00+01:00",
-"fin": "2026-12-28T20:00:00+01:00",
+"inicio": "2026-12-29T10:00:00+01:00",
+"fin": "2026-12-29T20:00:00+01:00",
 "lugar": "Escola Anselm Clavé de Ripollet",
 "descripcion": "De 10 a 13 h i de 17 a 20 h, al pati de l’Escola Anselm Clavé",
 "url": "https://www.ripollet.cat/actualitat/agenda/salta-pel-nadal-1"
-},
-{
-"titulo": "Recollida de cartes de Reis",
-"inicio": "2026-12-28T17:30:00+01:00",
-"fin": "2026-12-28T23:59:59+01:00",
-"lugar": "Carretera de l'Estació Ripollet",
-"descripcion": "A les 17.30 h, a la ctra. de l’Estació",
-"url": "https://www.ripollet.cat/actualitat/agenda/recollida-de-cartes-de-reis-3"
 },
 {
 "titulo": "Festa de Cap d’Any infantil",
